@@ -1,0 +1,32 @@
+{
+  "schema": "ragbaz.product/1",
+  "id": "ragbaz-repo-baz.ng-5",
+  "title": "BAZ NG-5 Noise Generator",
+  "subtitle": "MÍMISBRUNR · a local-first noise instrument",
+  "description": "Mix five noise voices, shape the sound with a sleep timer and slow modulation, and render a seamless loop. Patches and settings stay on the device.",
+  "maturity": "beta",
+  "license": "GPL-3.0",
+  "links": [
+    {
+      "kind": "pwa",
+      "label": "Open BAZ NG-5",
+      "url": "https://ragbaz.cc/synth/baz-ng-5-noise-generator",
+      "platform": "Hosted app · installable PWA"
+    },
+    {
+      "kind": "source",
+      "label": "BAZ NG-5 source",
+      "url": "https://github.com/tabenius/BAZ.NG-5"
+    }
+  ],
+  "installation": [
+    {
+      "text": "Web app. Open the generator in a browser and choose Install app or Add to Home Screen where available. Start it online once so it can cache the app."
+    }
+  ],
+  "gettingStarted": [
+    {
+      "text": "Start playback, bring up one noise voice, and adjust tone and level. Use BAKE TAPE to render a two-minute loop."
+    }
+  ]
+}
